@@ -29,8 +29,7 @@ O jogo é um jogo de fases criado em 2025 por Wemylly Joice Dutra Saraiva e Mari
 jogo/  
 ├── principal.py                # Ponto de entrada (inicialização do Jogo)  
 ├── fase_1.py                   # Fase 1 do Jogo   
-├── fase_2.py                   # Fase 2 do Jogo 
-|                   
+├── fase_2.py                   # Fase 2 do Jogo                    
 ├── fase_3.py                   # Fase 3 do Jogo  
 ├── fase_4.py                   # Fase 4 do Jogo
 └── ferramentas/                # Ferramentas
