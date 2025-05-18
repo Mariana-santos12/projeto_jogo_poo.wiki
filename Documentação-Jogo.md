@@ -2,7 +2,7 @@
 
 ## 1. Visão Geral:
 
-**Tecnologia Utilizada**: Python (3.12.10) + Pygame  
+**Tecnologia Utilizada**: Python (3.12.10) + Pygame (2.6.1)   
 **Descrição**: Implementação do jogo utilizando a biblioteca Pygame para renderização gráfica e lógica do jogo.  
 **Objetivo**: Criar uma versão funcional e modular do jogo com recursos básicos (controle da personagem, fases) e aberta a melhorias.
 
@@ -36,3 +36,36 @@ jogo/
 └── ferramentas/                # Ferramentas
     └── principal.py            # Constantes (cores, tamanhos, sons)
 ```
+## 3. Etapas de Entrega (Cronograma detalhado)  
+### Etapa 1: Protótipo Básico (Semana 1-4)  
+* Configuração do ambiente (Python 3.12.10, Pygame 2.6.1).  
+* Estrutura inicial do projeto (Tela inicial do Jogo e tela de fases (mapa)).
+* Obstáculos
+* Implementação do grid e renderização básica.
+### Etapa 2: Lógica do Jogo (Semana 5-8)  
+* Personagens completos (com todas as movimentações implementadas).
+* Colisões e limite de tala.
+* aumento progressivo da velocidade do background.
+* background de todas as fases renderizados
+### Etapa 3: Desenvolvimento das fases (Semana 9-12)
+* Geração de osbstáculos na tela 
+* implementação de efeitos sonoros
+* easter egg
+### Etapa 4: Comando de voz (Semana 13-16)
+* implementação de comando de voz na movimentação do personagem em todas as fases
+### Etapa 5: Polimento ( semana 17-20)
+* telas auxiliares ( fase finalizada, game over, história do jogo, conclusão do jogo)
+* música de fundo
+* implementação e renderização das telas auxiliares
+### Etapa 6: Testes e Entrega Final (Semana 21-24)
+* Testes de usabilidade (feedback dos jogadores).
+* Correção de bugs ( ex: falha no comando de voz)
+* Documentação final (README.md + comentários no código).
+## 4. Requisitos técnicos
+### 4.1 Dependências
+```
+python == 3.12.10
+pygame == 2.6.1
+
+```
+  
