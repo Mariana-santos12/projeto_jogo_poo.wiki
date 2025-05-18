@@ -30,7 +30,7 @@ jogo/
 ├── principal.py                # Ponto de entrada (inicialização do Jogo)  
 ├── fase_1.py                   # Fase 1 do Jogo   
 ├── fase_2.py                   # Fase 2 do Jogo 
-|   └── peca.py                 # Easter Egg (fase extra: peça)  
+|                   
 ├── fase_3.py                   # Fase 3 do Jogo  
 ├── fase_4.py                   # Fase 4 do Jogo
 └── ferramentas/                # Ferramentas
@@ -50,7 +50,7 @@ jogo/
 ### Etapa 3: Desenvolvimento das fases (Semana 9-12)
 * Geração de osbstáculos na tela 
 * implementação de efeitos sonoros
-* easter egg
+
 ### Etapa 4: Comando de voz (Semana 13-16)
 * implementação de comando de voz na movimentação do personagem em todas as fases
 ### Etapa 5: Polimento ( semana 17-20)
